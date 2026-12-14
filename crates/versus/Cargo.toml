@@ -1,0 +1,16 @@
+[package]
+name = "versus"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+ragcore.workspace = true
+aclsearch = { path = "../aclsearch" }
+chunker = { path = "../chunker" }
+anyhow.workspace = true
+serde_json.workspace = true
+rayon.workspace = true
+memchr = "2"
+rand.workspace = true
+rand_chacha.workspace = true

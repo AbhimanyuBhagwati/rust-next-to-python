@@ -1,0 +1,16 @@
+[workspace]
+[package]
+name = "pyfast"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+pyo3 = { version = "0.29", features = ["extension-module"] }
+numpy = "0.29"
+versus = { path = "../../../crates/versus" }
+rayon = "1"
+[profile.release]
+lto = "fat"
+codegen-units = 1

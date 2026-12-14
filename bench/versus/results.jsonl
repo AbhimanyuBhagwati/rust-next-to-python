@@ -1,0 +1,70 @@
+{"bits":2.25,"check":-0.02458486333489418,"f32_simd":21.667,"f32_simple":218.708,"i8":5.708,"lang":"rust"}
+{"lang": "python", "version": "3.12.12", "plain": 8928.79202729091, "sumprod": 1454.667013604194, "numpy_one": 469.5000243373215, "numpy_batch": 8.167000487446785, "i8_batch": 135.79096412286162, "bits_batch": 14.666991773992777, "check": -0.02458485599131823, "numba_compile_s": 0.31680354103446007, "numba": 183.08399012312293, "numba_fastmath": 23.16699828952551, "empty_numpy_call": null}
+{"f32_ms":22.815833,"i8_ms":5.710209,"lang":"rust","threads":1}
+{"f32_ms":12.456292000000001,"i8_ms":3.276,"lang":"rust","threads":14}
+{"lang": "python", "what": "scan", "f32_ms": 15.288666996639222, "i8_ms": 141.79262501420453}
+{"allocs":297348,"bold":1427952,"chars":22217850,"how":"borrow","lang":"rust","mb":284.268366,"mb_per_s":659.0038469614159,"seconds":0.431360708,"tags":5034695,"text_len":26109467,"threads":1}
+{"allocs":19378271,"bold":1427952,"chars":22217850,"how":"copy","lang":"rust","mb":284.268366,"mb_per_s":322.2948165919087,"seconds":0.882013459,"tags":5034695,"text_len":26109467,"threads":1}
+{"allocs":16476979,"bold":0,"chars":26662204,"how":"full","lang":"rust","mb":284.268366,"mb_per_s":188.91739564016513,"seconds":1.504723083,"tags":0,"text_len":0,"threads":1}
+{"lang": "python", "version": "3.12.12", "how": "plain", "mode": "one", "workers": 1, "mb": 284.268366, "seconds": 6.023845291987527, "mb_per_s": 47.1905157289004, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "one", "workers": 1, "mb": 284.268366, "seconds": 3.6598012080066837, "mb_per_s": 77.67317125807148, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.14.3", "how": "fast", "mode": "one", "workers": 1, "mb": 284.268366, "seconds": 2.711594708962366, "mb_per_s": 104.83438585435938, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.12.12", "how": "lxml", "mode": "one", "workers": 1, "mb": 284.268366, "seconds": 2.0007763750036247, "mb_per_s": 142.07902969640224, "chars": 31289096, "bold": 0, "tags": 0, "text_len": 31289096}
+{"lang": "python", "version": "3.12.12", "how": "bs4", "mode": "one", "workers": 1, "mb": 284.268366, "seconds": 19.422497708990704, "mb_per_s": 14.636035501675552, "chars": 31872784, "bold": 0, "tags": 0, "text_len": 31872784}
+{"allocs":297348,"bold":1427952,"chars":22217850,"how":"borrow","lang":"rust","mb":284.268366,"mb_per_s":1279.3199834480868,"seconds":0.222202709,"tags":5034695,"text_len":26109467,"threads":2}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "procs", "workers": 2, "mb": 284.268366, "seconds": 1.9559518750174902, "mb_per_s": 145.33505125092, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "threads", "workers": 2, "mb": 284.268366, "seconds": 3.655858249985613, "mb_per_s": 77.75694421443137, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.14.3t", "how": "fast", "mode": "threads", "workers": 2, "mb": 284.268366, "seconds": 1.5506902909837663, "mb_per_s": 183.3173056237159, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"allocs":297348,"bold":1427952,"chars":22217850,"how":"borrow","lang":"rust","mb":284.268366,"mb_per_s":2280.3906375656547,"seconds":0.12465775,"tags":5034695,"text_len":26109467,"threads":4}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "procs", "workers": 4, "mb": 284.268366, "seconds": 1.005025917023886, "mb_per_s": 282.84680144546354, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "threads", "workers": 4, "mb": 284.268366, "seconds": 3.6761098749702796, "mb_per_s": 77.32858256917531, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.14.3t", "how": "fast", "mode": "threads", "workers": 4, "mb": 284.268366, "seconds": 0.983991791959852, "mb_per_s": 288.8930256560499, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"allocs":297348,"bold":1427952,"chars":22217850,"how":"borrow","lang":"rust","mb":284.268366,"mb_per_s":4200.9353182732575,"seconds":0.067667875,"tags":5034695,"text_len":26109467,"threads":8}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "procs", "workers": 8, "mb": 284.268366, "seconds": 0.516371000034269, "mb_per_s": 550.5118722413431, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "threads", "workers": 8, "mb": 284.268366, "seconds": 3.71067475003656, "mb_per_s": 76.60826807771261, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.14.3t", "how": "fast", "mode": "threads", "workers": 8, "mb": 284.268366, "seconds": 2.8655512499972247, "mb_per_s": 99.20198286464964, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"allocs":297348,"bold":1427952,"chars":22217850,"how":"borrow","lang":"rust","mb":284.268366,"mb_per_s":5579.263673096881,"seconds":0.050950875,"tags":5034695,"text_len":26109467,"threads":14}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "procs", "workers": 14, "mb": 284.268366, "seconds": 0.3964795830543153, "mb_per_s": 716.9810960002371, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.12.12", "how": "fast", "mode": "threads", "workers": 14, "mb": 284.268366, "seconds": 3.7561838749679737, "mb_per_s": 75.68009859539258, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.14.3t", "how": "fast", "mode": "threads", "workers": 14, "mb": 284.268366, "seconds": 4.053130916028749, "mb_per_s": 70.13550065106845, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"lang": "python", "version": "3.14.3t", "how": "fast", "mode": "threads", "workers": 1, "mb": 284.268366, "seconds": 2.621174541010987, "mb_per_s": 108.45075806754849, "chars": 22217850, "bold": 1427952, "tags": 5034695, "text_len": 26109467}
+{"own": [], "one": 2.63, "four": 1.03, "fourteen": 4.19}
+{"own": ["functions"], "one": 2.66, "four": 1.06, "fourteen": 4.19}
+{"own": ["sets"], "one": 2.74, "four": 1.03, "fourteen": 5.24}
+{"own": ["regex"], "one": 2.63, "four": 0.84, "fourteen": 1.54}
+{"own": ["sets", "regex"], "one": 2.62, "four": 0.83, "fourteen": 1.68}
+{"own": ["sets", "regex", "code"], "one": 2.61, "four": 0.79, "fourteen": 1.87}
+{"lang": "python", "layout": "lists", "mb": 94.748672, "build_ms": 276.8686659983359, "check_ms": 82.39283296279609, "gc_ms": 35.213208000641316, "drop_ms": 21.673333016224205, "hits": 58830, "one_list": 72}
+{"lang": "python", "layout": "tuples", "mb": 67.862528, "build_ms": 116.93624994950369, "check_ms": 82.01754203764722, "gc_ms": 9.687209036201239, "drop_ms": 16.11562498146668, "hits": 58830, "one_list": 56}
+{"lang": "python", "layout": "numpy flat", "mb": 7.980872, "check_ms": 10.230750020127743, "hits": 58830}
+{"lang": "python", "how": "json", "seconds": 1.062073834007606, "rss_mb": 447.954944, "n": 1000000}
+{"lang": "python", "how": "empty", "rss_mb": 41.877504}
+{"build_ms":27.324832999999998,"check_ms":5.535125,"drop_ms":5.713834,"hits":58830,"lang":"rust","layout":"nested","mb":40.206336}
+{"check_ms":5.084625,"hits":58830,"lang":"rust","layout":"flat","mb":7.980872}
+{"how":"own","lang":"rust","n":1000000,"rss_mb":424.230912,"seconds":0.204915542}
+{"borrowed":609900,"how":"borrow","lang":"rust","n":1000000,"rss_mb":313.7536,"seconds":0.19644925}
+{"lang": "python", "how": "plain", "share": 1.0, "ms": 2.3267705109901726, "compared": 1801.0, "same": 100, "of": 100}
+{"lang": "python", "how": "plain", "share": 0.3, "ms": 8.058979496126994, "compared": 6501.0, "same": 100, "of": 100}
+{"lang": "python", "how": "plain", "share": 0.1, "ms": 18.9326039981097, "compared": 14833.5, "same": 100, "of": 100}
+{"lang": "python", "how": "plain", "share": 0.03, "ms": 49.12518753553741, "compared": 37254.5, "same": 100, "of": 100}
+{"lang": "python", "how": "batched", "share": 1.0, "ms": 1.2622910144273192, "compared": 1801.0, "same": 100, "of": 100}
+{"lang": "python", "how": "batched", "share": 0.3, "ms": 4.547791526420042, "compared": 6501.0, "same": 100, "of": 100}
+{"lang": "python", "how": "batched", "share": 0.1, "ms": 11.236041988013312, "compared": 14833.5, "same": 100, "of": 100}
+{"lang": "python", "how": "batched", "share": 0.03, "ms": 31.286646000808105, "compared": 37254.5, "same": 100, "of": 100}
+{"compile_s": 1.8573693750076927}
+{"lang": "python", "how": "numba", "share": 1.0, "ms": 0.1804789644666016, "compared": 1801.0, "same": 100, "of": 100}
+{"lang": "python", "how": "numba", "share": 0.3, "ms": 0.55616648751311, "compared": 6501.0, "same": 100, "of": 100}
+{"lang": "python", "how": "numba", "share": 0.1, "ms": 1.418311963789165, "compared": 14833.5, "same": 100, "of": 100}
+{"lang": "python", "how": "numba", "share": 0.03, "ms": 3.6859379906672984, "compared": 37254.5, "same": 100, "of": 100}
+{"share": 1.0, "no_filter_ms": 0.42689547990448773, "python_filter_ms": 0.5268749955575913, "calls": 299.0}
+{"share": 0.1, "no_filter_ms": 0.5366670084185898, "python_filter_ms": 5.071083520306274, "calls": 2659.0}
+{ "call_rust_ns": 31.419417064171284, "call_python_ns": 16.66633307468146, "np_dot_ns": 328.79792037419975, "pages_one_thread_s": 0.4368477090029046, "pages_14_python_threads_s": 0.04014041705522686, "pages_many_s": 0.059844458010047674, "search_1.0_ms": 0.1746460038702935, "search_1.0_same": 100, "search_0.1_ms": 1.1213959951419383, "search_0.1_same": 100, "error": "bad question or group"}
+{"rust": 2.6752909761853516, "python": 18.3962500304915, "numpy": 117.92812502244487, "bs4_langchain": 425.00604200176895, "sentence_transformers": 5534.864459012169}
+{"bits":139.917,"check":-0.02458486333489418,"f32_simd":3543.958,"f32_simple":3787.25,"i8":623.542,"lang":"rust debug"}
+{"allocs":297348,"bold":1427952,"chars":22217850,"how":"borrow","lang":"rust debug","mb":284.268366,"mb_per_s":46.56724633314111,"seconds":6.104470167,"tags":5034695,"text_len":26109467,"threads":1}
+{"again_ms":0.0469375,"compared":1801.0,"lang":"rust","ms":0.155229,"same":100,"share":1.0}
+{"again_ms":0.227562,"compared":6501.0,"lang":"rust","ms":0.46610399999999996,"same":100,"share":0.3}
+{"again_ms":0.6748959999999999,"compared":14833.5,"lang":"rust","ms":1.0715625000000002,"same":100,"share":0.1}
+{"again_ms":2.0519375,"compared":37254.5,"lang":"rust","ms":2.8362915,"same":100,"share":0.03}
+{"lang":"rust","per_s":942.9915816105076,"share":0.1,"threads":1}
+{"lang":"rust","per_s":8719.08786901447,"share":0.1,"threads":14}
